@@ -1,0 +1,13 @@
+{
+  "name": "cloudflare-chess-monorepo",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:worker": "cd worker && npx wrangler dev",
+    "deploy:worker": "cd worker && npx wrangler deploy",
+    "deploy:frontend": "cd frontend && npm run build && npx wrangler pages deploy ./dist"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0"
+  }
+}

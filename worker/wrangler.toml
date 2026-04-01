@@ -1,0 +1,12 @@
+name = "cloudflare-chess-backend"
+main = "src/index.ts"
+compatibility_date = "2024-03-01"
+
+[durable_objects]
+bindings = [
+  { name = "CHESS_GAME", class_name = "ChessGame" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChessGame"]
